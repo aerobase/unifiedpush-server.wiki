@@ -7,3 +7,4 @@ Here is a list of companies that are using the Unified Push Server. Add your pro
 * [Trivento](http://www.trivento.nl)
 * [Brightify](http://www.brightify.org)
 * [FeedHenry](http://www.feedhenry.com/feedhenry-and-red-hat-pushing-ahead-with-integrations/)
+* [Atulsia] (http://www.atulsia.com)

@@ -9,8 +9,6 @@ Unifiedpush-server is an enterprise push notification server written in Java tec
 ### Unifiedpush-server
 ##### Source Checkout
     git clone https://github.com/C-B4/aerogear-unifiedpush-server.git
-##### Manually install Wildfly 8.2 to maven repo
-    mvn install:install-file -Dfile=wildfly-as-8.2.0.Final.tar.gz -DgroupId=org.wildfly.wildfly-as -DartifactId=wildfly-as -Dversion=8.2.0.Final -Dpackaging=tar.gz -DgeneratePom=true;
 ##### Build Unifiedpush-server
     mvn clean install
     mvn clean install -f build/pom.xml;

@@ -10,5 +10,5 @@ By default, unifiedpush-server does not use HTTPS. If you want to enable HTTPS f
 
 Because the hostname in our example is 'ups.example.com', unifiedpush-server will look for key and certificate files called /etc/unifiedpush/ssl/ups.example.com.key and /etc/unifiedpush/ssl/ups.example.com.crt, respectively. Create the /etc/unifiedpush/ssl directory and copy your key and certificate there.
 
-    sudo mkdir -p /etc/gitlab/ssl
-    sudo chmod 700 /etc/gitlab/ssl
+    sudo mkdir -p /etc/unifiedpush/ssl
+    sudo chmod 700 /etc/unifiedpush/ssl

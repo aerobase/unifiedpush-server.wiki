@@ -1,6 +1,6 @@
 ## After installation
 
-Your Unifiedpush instance should reachable over HTTP at the IP or hostname of your server. You can login as an admin user with username root and password 123.
+Your Unifiedpush instance should reachable over HTTP at the IP or hostname of your server. You can login as an admin user with **username:** root and **password:** 123.
 
 ### General Configuration options
 See 

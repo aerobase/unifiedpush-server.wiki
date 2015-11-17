@@ -19,3 +19,10 @@ For self-signed certificate, we can create the SSL key and certificate files in 
     sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/unifiedpush/ssl/ups.example.com.key -out /etc/unifiedpush/ssl/ups.example.com.crt
 
 Now run `sudo unifiedpush-ctl reconfigure`. When the reconfigure finishes your Unifiedpus instance should be reachable at https://ups.example.com.
+
+## Redirect HTTP requests to HTTPS
+
+By default, when you specify an external_url starting with 'https', Nginx will no longer listen for unencrypted HTTP traffic on port 80. If you want to redirect all HTTP traffic to HTTPS you can use the `redirect_http_to_https` setting.
+
+    external_url "https://ups.example.com"
+    nginx['redirect_http_to_https'] = true

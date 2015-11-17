@@ -45,3 +45,15 @@ To set the location of ssl certificates create /etc/unifiedpush/ssl directory, p
 
     nginx['ssl_certificate'] = "/etc/unifiedpush/ssl/ups.example.crt"
     nginx['ssl_certificate_key'] = "/etc/unifiedpush/ssl/ups.example.com.key"
+
+## Setting the NGINX listen address or addresses
+
+By default NGINX will accept incoming connections on all local IPv4 addresses. You can change the list of addresses in /etc/unifiedpush/unifiedpush.rb.
+
+    nginx['listen_addresses'] = ["0.0.0.0", "[::]"] # listen on all IPv4 and IPv6 addresses
+
+## Setting the NGINX listen port
+
+By default NGINX will listen on the port specified in external_url or implicitly use the right port (80 for HTTP, 443 for HTTPS). If you are running Unifiedpush behind a reverse proxy, you may want to override the listen port to something else. For example, to use port 8181:
+`nginx['listen_port'] = 8181`
+

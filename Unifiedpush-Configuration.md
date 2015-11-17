@@ -12,7 +12,7 @@ See
 See
 
 ### Enable HTTPS
-See [https://github.com/C-B4/unifiedpush-server/wiki/Enable-HTTPS](https://github.com/C-B4/unifiedpush-server/wiki/Enable-HTTPS)
+See [Enable HTTPS](https://github.com/C-B4/unifiedpush-server/wiki/_NGINX-settings#enable-https)
 
 ### Redirect HTTP requests to HTTPS.
 See 

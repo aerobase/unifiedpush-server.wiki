@@ -21,7 +21,7 @@ On Centos 6 and 7, the commands below will also open HTTP and SSH access in the 
     curl -LJO http://ups.c-b4.com/ups/packages/el/7/unifiedpush-server-XXX.rpm
     sudo rpm -i unifiedpush-server-XXX.rpm
 
-## Configure and start GitLab
+## Configure and start Unifiedpush Server
     sudo unifiedpush-ctl reconfigure
 
 ## Operating Systems

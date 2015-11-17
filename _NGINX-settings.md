@@ -26,3 +26,12 @@ By default, when you specify an external_url starting with 'https', Nginx will n
 
     external_url "https://ups.example.com"
     nginx['redirect_http_to_https'] = true
+
+## Change the default port and the SSL certificate locations
+If you need to use an HTTPS port other than the default (443), just specify it as part of the external_url.
+
+    external_url "https://ups.example.com:2443"
+To set the location of ssl certificates create /etc/unifiedpush/ssl directory, place the .crt and .key files in the directory and specify the following configuration:
+
+    nginx['ssl_certificate'] = "/etc/unifiedpush/ssl/ups.example.crt"
+    nginx['ssl_certificate_key'] = "/etc/unifiedpush/ssl/ups.example.com.key"

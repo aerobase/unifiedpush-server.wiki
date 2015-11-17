@@ -12,13 +12,13 @@ See
 See
 
 ### Enable HTTPS
-See [Enable HTTPS](https://github.com/C-B4/unifiedpush-server/wiki/_NGINX-settings#enable-https)
+See [Enable HTTPS](https://github.com/C-B4/omnibus-unifiedpush-server/blob/master/doc/settings/nginx.md#enable-https)
 
 ### Redirect HTTP requests to HTTPS.
-See [Redirect HTTP requests to HTTPS](https://github.com/C-B4/unifiedpush-server/wiki/_NGINX-settings#redirect-http-requests-to-https)
+See [Redirect HTTP requests to HTTPS](https://github.com/C-B4/omnibus-unifiedpush-server/blob/master/doc/settings/nginx.md#redirect-http-requests-to-https)
 
 ### Change the default port and the ssl certificate locations.
-See [Change the default port and the SSL certificate locations](https://github.com/C-B4/unifiedpush-server/wiki/_NGINX-settings#change-the-default-port-and-the-ssl-certificate-locations)
+See [Change the default port and the SSL certificate locations](https://github.com/C-B4/omnibus-unifiedpush-server/blob/master/doc/settings/nginx.md#change-the-default-port-and-the-ssl-certificate-locations)
 
 ### Use non-packaged web-server
 See 
@@ -36,4 +36,4 @@ Adding ENV Vars to the Unifiedpush Runtime Environment
 See 
 
 ### Setting the NGINX listen address or addresses
-See [Setting the NGINX listen address or addresses](https://github.com/C-B4/unifiedpush-server/wiki/_NGINX-settings#setting-the-nginx-listen-address-or-addresses)
+See [Setting the NGINX listen address or addresses](https://github.com/C-B4/omnibus-unifiedpush-server/blob/master/doc/settings/nginx.md#setting-the-nginx-listen-address-or-addresses)

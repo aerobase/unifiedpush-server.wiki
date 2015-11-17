@@ -12,7 +12,7 @@ Because the hostname in our example is 'ups.example.com', unifiedpush-server wil
 
     sudo mkdir -p /etc/unifiedpush/ssl
     sudo chmod 700 /etc/unifiedpush/ssl
-    sudo cp ups.example.com.key ups.example.com.crt /etc/gitlab/ssl/
+    sudo cp ups.example.com.key ups.example.com.crt /etc/unifiedpush/ssl/
 
 For self-signed certificate, we can create the SSL key and certificate files in one motion by typing:
 
@@ -31,6 +31,16 @@ By default, when you specify an external_url starting with 'https', Nginx will n
 If you need to use an HTTPS port other than the default (443), just specify it as part of the external_url.
 
     external_url "https://ups.example.com:2443"
+
+In addition proxy-https configuration should be changed to wildfly-standalone-full.xml.erb
+
+    # vi /opt/unifiedpush/embedded/cookbooks/unifiedpush/templates/default/wildfly-standalone-full.xml.erb:
+    <socket-binding-group name="standard-sockets" default-interface="public" port-offset="${jboss.socket.binding.port-offset:0}">
+        ...
+        <socket-binding name="proxy-https" port="2443"/>
+        ...
+    </socket-binding-group>
+    
 To set the location of ssl certificates create /etc/unifiedpush/ssl directory, place the .crt and .key files in the directory and specify the following configuration:
 
     nginx['ssl_certificate'] = "/etc/unifiedpush/ssl/ups.example.crt"

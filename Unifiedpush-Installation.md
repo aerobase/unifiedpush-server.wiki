@@ -24,6 +24,12 @@ On Centos 6 and 7, the commands below will also open HTTP and SSH access in the 
 ## Configure and start Unifiedpush Server
     sudo unifiedpush-ctl reconfigure
 
+### After Installation 
+Your Unifiedpush instance should reachable over HTTP at the IP or hostname of your server. You can login as an admin user with **username:** admin and **password:** 123.
+
+### Configuration Options 
+See [https://github.com/C-B4/unifiedpush-server/wiki/Unifiedpush-Configuration](https://github.com/C-B4/unifiedpush-server/wiki/Unifiedpush-Configuration)
+
 ## Operating Systems
 ### Supported Unix distributions
 

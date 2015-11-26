@@ -3,13 +3,13 @@
 Your Unifiedpush instance should reachable over HTTP at the IP or hostname of your server. You can login as an admin user with **username:** root and **password:** 123.
 
 ### General Configuration options
-See 
+See [General Configuration options](https://github.com/C-B4/omnibus-unifiedpush-server/blob/master/doc/settings/configuration.md#configuration-options)
 
 ### Configuring the external URL for Unifiedpush
-See 
+See [Configuring the external URL for Unifiedpush](https://github.com/C-B4/omnibus-unifiedpush-server/blob/master/doc/settings/configuration.md#configuring-the-external-url-for-unifiedpush)
 
 ### Changing the name of the Unifiedpush user / group
-See
+See [Changing the name of the Unifiedpush user](https://github.com/C-B4/omnibus-unifiedpush-server/blob/master/doc/settings/configuration.md#changing-the-name-of-the-unifiedpush-user--group)
 
 ### Enable HTTPS
 See [Enable HTTPS](https://github.com/C-B4/omnibus-unifiedpush-server/blob/master/doc/settings/nginx.md#enable-https)

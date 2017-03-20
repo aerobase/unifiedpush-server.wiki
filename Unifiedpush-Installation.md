@@ -9,12 +9,12 @@ Since an installation from source is a lot of work and error prone we strongly r
 #### CentOS/RHEL/Fedora
 On Centos 6 and 7, the commands below will also open HTTP and SSH access in the system firewall.
 
-    sudo yum install java-1.8.0-openjdk
+    sudo yum install java-1.8.0-openjdk python
     sudo firewall-cmd --permanent --add-service=http
 
 #### Debian/Ubuntu
 
-    apt-get install openjdk-8-jdk
+    apt-get install openjdk-8-jdk python
 
 ### Add the Unifiedpush package server and install the package
 

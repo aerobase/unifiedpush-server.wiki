@@ -1,7 +1,7 @@
 ## Omnibus package installation (recommended)
-We recommend installing the Omnibus package instead of installing [AeroGear](https://github.com/aerogear/aerogear-unifiedpush-server) from source. Omnibus Unifiedpush takes just 2 minutes to install and is packaged in the popular [deb](http://ups.c-b4.com/ups/packages/) and [rpm](http://ups.c-b4.com/ups/packages/) formats. Compared to an installation from source, the Omnibus package is faster to install and upgrade, more reliable to upgrade and maintain, and it shortens the response time for our subscribers' issues. A package contains UnifiedPush and all its depencies (Nginx, PostgreSQL, Wildfly, AeroGear, etc.), it can be installed without an internet connection. For troubleshooting and configuration options please see the [Omnibus UnifiedPush Configuration](https://github.com/C-B4/unifiedpush-server/wiki/Unifiedpush-Configuration).
+We recommend installing the Omnibus package instead of installing [AeroBase](https://github.com/aerobase/unifiedpush-server) from source. Omnibus AeroBase takes just 2 minutes to install and is packaged in the popular [deb](http://ups.c-b4.com/ups/packages/) and [rpm](http://ups.c-b4.com/ups/packages/) formats. Compared to an installation from source, the Omnibus package is faster to install and upgrade, more reliable to upgrade and maintain, and it shortens the response time for our subscribers' issues. A package contains AeroBase and all its dependencies (Nginx, PostgreSQL, Wildfly, AeroGear, KeyCloak, Cassandra, etc.), it can be installed without an internet connection. For troubleshooting and configuration options please see the [Omnibus AeroBase Configuration](https://github.com/aerobase/unifiedpush-server/wiki/Unifiedpush-Configuration).
 
-## Install Unifiedpush 
+## Install AeroBase 
 Since an installation from source is a lot of work and error prone we strongly recommend the fast and reliable Omnibus package installation (deb/rpm).
 
 [Download the package](http://ups.c-b4.com/ups/packages/)
@@ -9,12 +9,12 @@ Since an installation from source is a lot of work and error prone we strongly r
 #### CentOS/RHEL/Fedora
 On Centos 6 and 7, the commands below will also open HTTP and SSH access in the system firewall.
 
-    sudo yum install java-1.7.0-openjdk
+    sudo yum install java-1.8.0-openjdk
     sudo firewall-cmd --permanent --add-service=http
 
 #### Debian/Ubuntu
 
-    apt-get install openjdk-7-jdk
+    apt-get install openjdk-8-jdk
 
 ### Add the Unifiedpush package server and install the package
 
@@ -25,10 +25,10 @@ On Centos 6 and 7, the commands below will also open HTTP and SSH access in the 
     sudo unifiedpush-ctl reconfigure
 
 ### After Installation 
-Your Unifiedpush instance should reachable over HTTP at the IP or hostname of your server. You can login as an admin user with **username:** admin and **password:** 123.
+Your AeroBase instance should reachable over HTTP at the IP or hostname of your server. You can login as an admin user with **username:** admin and **password:** 123.
 
 ### Configuration Options 
-See [https://github.com/C-B4/unifiedpush-server/wiki/Unifiedpush-Configuration](https://github.com/C-B4/unifiedpush-server/wiki/Unifiedpush-Configuration)
+See [https://github.com/aerobase/unifiedpush-server/wiki/Unifiedpush-Configuration](https://github.com/aerobase/unifiedpush-server/wiki/Unifiedpush-Configuration)
 
 ## Operating Systems
 ### Supported Unix distributions

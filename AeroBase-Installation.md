@@ -4,9 +4,10 @@ We recommend installing the Omnibus package instead of installing [AeroBase](htt
 ## Install AeroBase 
 Since an installation from source is a lot of work and error prone we strongly recommend the fast and reliable Omnibus package installation (deb/rpm).
 
-[Download the package](http://ups.c-b4.com/ups/packages/)
+[Download the packages](https://bintray.com/aerobase)
+
 ### Install and configure the necessary dependencies
-#### CentOS/RHEL/Fedora
+#### CentOS/RHEL/Fedora 
 On Centos 6 and 7, the commands below will also open HTTP and SSH access in the system firewall.
 
     sudo yum install java-1.8.0-openjdk python

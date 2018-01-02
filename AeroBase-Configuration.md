@@ -1,6 +1,6 @@
 ## After installation
 
-Your AeroBase instance should reachable over HTTP at the IP or hostname of your server. You can login as an admin user with **username:** root and **password:** 123.
+Your Aerobase instance should reachable over HTTP at the IP or hostname of your server. You can login as an admin user with **username:** root and **password:** 123.
 
 ### General Configuration options
 See [General Configuration options](https://github.com/aerobase/omnibus-unifiedpush-server/blob/master/doc/settings/configuration.md#configuration-options)

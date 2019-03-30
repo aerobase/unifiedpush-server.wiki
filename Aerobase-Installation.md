@@ -19,8 +19,8 @@ On Centos 6 and 7, the commands below will also open HTTP and SSH access in the 
 
 ### Download the latest Unifiedpush package server and install the package
 
-    sudo rpm -i keycloak-server-XXX.rpm
-    sudo rpm -i unifiedpush-server-XXX.rpm
+    sudo rpm -i aerobase-iam-XXX.rpm
+    sudo rpm -i aerobase-XXX.rpm
 
 ## Configure and start Unifiedpush Server
     sudo unifiedpush-ctl reconfigure
